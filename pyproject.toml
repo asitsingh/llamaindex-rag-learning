@@ -1,0 +1,32 @@
+[project]
+name = "handbook-rag"
+version = "0.1.0"
+description = "A transparent LlamaIndex RAG learning project"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "llama-index-core>=0.12,<0.15",
+    "llama-index-embeddings-openai>=0.3,<0.6",
+    "llama-index-llms-openai>=0.3,<0.7",
+    "python-dotenv>=1.0,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.9,<0.15"]
+
+[project.scripts]
+handbook-rag = "handbook_rag.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/handbook_rag"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+

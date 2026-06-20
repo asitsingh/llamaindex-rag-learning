@@ -1,0 +1,47 @@
+[
+  {
+    "question": "How many paid vacation days do full-time employees receive?",
+    "expected_source": "leave.md",
+    "expected_terms": ["20", "days"]
+  },
+  {
+    "question": "When is a medical note required for sick leave?",
+    "expected_source": "leave.md",
+    "expected_terms": ["three", "consecutive"]
+  },
+  {
+    "question": "Can I access internal systems remotely without the VPN?",
+    "expected_source": "remote-work.md",
+    "expected_terms": ["VPN"]
+  },
+  {
+    "question": "What approval is needed to work from another country?",
+    "expected_source": "remote-work.md",
+    "expected_terms": ["People Operations", "Security"]
+  },
+  {
+    "question": "What is the daily meal allowance for business travel?",
+    "expected_source": "expenses.md",
+    "expected_terms": ["$75"]
+  },
+  {
+    "question": "How quickly must a lost company device be reported?",
+    "expected_source": "security.md",
+    "expected_terms": ["one hour"]
+  },
+  {
+    "question": "How much is the annual learning budget?",
+    "expected_source": "benefits.md",
+    "expected_terms": ["$1,500"]
+  },
+  {
+    "question": "When does health coverage begin?",
+    "expected_source": "benefits.md",
+    "expected_terms": ["first day"]
+  },
+  {
+    "question": "What is the office Wi-Fi password?",
+    "expected_source": null,
+    "expected_terms": ["don't have enough information"]
+  }
+]
